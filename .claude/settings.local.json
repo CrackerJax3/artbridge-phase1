@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes 2>&1 | tail -30)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes --name artbridge 2>&1 | tail -30)",
+      "Read(//d/Desktop/ArtBridge/**)",
+      "Bash(npx create-next-app@latest artbridge-phase1 --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --no-git --yes)",
+      "Bash(cp -r \"D:/Desktop/ArtBridge/artbridge-phase1/.\" \"D:/Desktop/ArtBridge/ArtBridgePhase1/\" && ls \"D:/Desktop/ArtBridge/ArtBridgePhase1\")",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npm install @supabase/supabase-js @supabase/ssr @anthropic-ai/sdk 2>&1 | tail -10)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npm install @react-pdf/renderer lucide-react clsx tailwind-merge class-variance-authority 2>&1 | tail -10)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npm install @radix-ui/react-dialog @radix-ui/react-dropdown-menu @radix-ui/react-select @radix-ui/react-checkbox @radix-ui/react-label @radix-ui/react-slot 2>&1 | tail -10)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npm install @radix-ui/react-toast @radix-ui/react-tabs @radix-ui/react-avatar @radix-ui/react-separator @radix-ui/react-scroll-area @radix-ui/react-progress @radix-ui/react-popover @radix-ui/react-alert-dialog sonner 2>&1 | tail -10)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npx shadcn@latest add button card input label textarea select checkbox badge avatar tabs toast dialog alert-dialog progress separator scroll-area --yes 2>&1 | tail -30)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npx shadcn@latest add button --yes 2>&1 | tail -20)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npx shadcn@latest add card input label textarea --yes 2>&1 | tail -20)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npx shadcn@latest add select checkbox badge --yes 2>&1 | tail -20)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npx shadcn@latest add avatar tabs dialog alert-dialog --yes 2>&1 | tail -20)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npx shadcn@latest add progress separator scroll-area --yes 2>&1 | tail -20)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npm run build 2>&1 | tail -60)",
+      "Bash(cd \"D:/Desktop/ArtBridge/ArtBridgePhase1\" && npm run build 2>&1 | tail -30)"
+    ]
+  }
+}
